@@ -1,9 +1,10 @@
 .App {
   text-align: center;
+  min-height: 100vh;
 }
 
 .App-logo {
-  height: 40vmin;
+  height: 10vmin;
   pointer-events: none;
 }
 
@@ -14,18 +15,41 @@
 }
 
 .App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+  min-height: 10vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
   color: white;
+  padding-top: 5%;
+}
+
+.Main-color {
+  background-color: #282c34;
 }
 
 .App-link {
   color: #61dafb;
+}
+
+.tic-tac-toe-main{
+  margin-top: 20px;
+}
+
+.tic-tac-toe-grid{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  grid-template-rows: repeat(3,1fr);
+}
+
+.square {
+  height: 34px;
+  width: 34px;
+}
+
+button {
+
 }
 
 @keyframes App-logo-spin {
